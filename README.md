@@ -34,8 +34,7 @@ A modern, responsive landing page for **IELTSPro**, built using **React**, **Vit
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/yourusername/ielts-institute-homepage.git
-
+git clone https://github.com/karusaini/ielts-institute-homepage
 2. Navigate to the project folder
 
 cd ielts-institute-homepage
@@ -80,7 +79,7 @@ Author / Contact
 
 Created by Karina Saini
 
-GitHub: https://github.com/karusaini
+GitHub: https://github.com/karusaini/ielts-institute-homepage
 
 Email: hello@karinasaini.me
 ```
