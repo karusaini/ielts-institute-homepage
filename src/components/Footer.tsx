@@ -18,7 +18,7 @@ export default function FooterSection() {
     <footer className="bg-indigo-600 text-white py-12 px-6 md:px-20">
       <div className="max-w-7xl mx-auto grid gap-8 sm:grid-cols-1 md:grid-cols-4 text-center md:text-left">
         <div>
-          <h2 className="text-2xl font-bold mb-4">IELTSPro</h2>
+          <h2 className="text-2xl font-bold mb-4">IELTSProo</h2>
           <p className="text-gray-200">
             Helping students achieve their dream IELTS band score with expert
             guidance.
